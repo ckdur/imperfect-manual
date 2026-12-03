@@ -50,7 +50,8 @@ To license your Imperfect Collection installation, follow these steps.
    If you do not have a valid license file yet:
 
    - Insert a **USB stick formatted in FAT32** into the MK machine.
-   - Access the **Settings menu** by pressing the Service button.
+   - Open the **Settings menu** by pressing **TEST and SERVICE together**
+     (see :ref:`settings_section`).
    - Select **USB System Registration**.
 
    The system will generate a file named **`request.txt`** on your USB stick.

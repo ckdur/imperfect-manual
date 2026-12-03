@@ -143,11 +143,23 @@ Accessing the Settings Menu
 
 To access the Settings menu:
 
-1. Press the **TEST button** located inside your MK machine. This button is typically used for system-level configuration and maintenance tasks.
+1. Press **TEST and SERVICE together** (the buttons inside your MK machine)
+   while the game list is shown. Both must go down within about 0.2 seconds
+   of each other: a single TEST press only moves the selection, and a single
+   SERVICE press selects. Holding one button and pressing the other later
+   does not open Settings.
 2. To exit the Settings menu, either:
 
-   - Select **Save and Exit** from the menu, or  
+   - Select **Save and Exit** from the menu,
+   - Press **TEST and SERVICE together** again, or
    - Press the **CLEAR button** while the list of settings is shown.
+
+.. note::
+
+   A home-made IO board (for example a Raspberry Pi Pico running
+   true-lxio-pico) needs a **SERVICE** switch as well as TEST: without it the
+   Settings menu cannot be opened. On true-lxio-pico, SERVICE is GPIO 15 and
+   TEST is GPIO 14 (each switch to GND).
 
 Inside the Settings menu the three buttons of the machine work like in the
 operator menu of a game, so no pad is needed:

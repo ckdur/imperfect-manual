@@ -22,7 +22,8 @@ Updating Procedure
 
 3. **Verify Update Detection**
 
-   - Access the **Settings menu** by pressing the Service button.
+   - Open the **Settings menu** by pressing **TEST and SERVICE together**
+     (see :ref:`settings_section`).
    - Check the **USB Update** status:
 
      - If it shows **“USB Update: 0”**, the update file has been detected and 
