@@ -1,3 +1,32 @@
+.. _changelog_after_200_section:
+
+Since 2.0.0 (development, not released)
+=======================================
+
+Work done after the 2.0.0 images, in the source tree and tested in a virtual
+machine only; none of it is in a released image yet. Dates are December 2026.
+
+- **PMOD**: old games (1st up to NX) listed with their own **channel and
+  version**, one wheel entry per game and song (no more merging of songs that
+  share a title), and their **background animations** played from the game
+  data, repeating until the song ends (:doc:`importer/pmod`). PMOD was merged
+  with the upstream project (OpenGL as the default renderer, AV1 movies, new
+  PDLC package format).
+- **3D autoplay / live pages**: the 3D view follows a running game more
+  closely (the game waits for the page while it calculates, then starts at the
+  right moment), with judgement windows and scoring taken from each game's
+  code. **Mission** stages and **NXA Brain Shower** stages are not followed:
+  the page says *Not supported: mission / Brain Shower*
+  (:ref:`online_3d_section`). The mission counters of NX1 to Prime 2 and XX are
+  now sent to the live pages.
+- **Importer**: a **Phoenix 2** entry in the importer list that records, for
+  research, how the original Phoenix 2 start-up talks to its SenseLock dongle.
+  It needs the real dongle, asks for your agreement first and only uploads the
+  recording it makes. It is not a backup of the game.
+- **License pages** (the download and the audit pages of the license site)
+  use the same look as the cabinet's web.
+
+
 .. _changelog_section:
 
 Release notes 2.0.0
