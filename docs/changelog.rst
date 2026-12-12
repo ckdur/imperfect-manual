@@ -19,6 +19,12 @@ machine only; none of it is in a released image yet. Dates are December 2026.
   the page says *Not supported: mission / Brain Shower*
   (:ref:`online_3d_section`). The mission counters of NX1 to Prime 2 and XX are
   now sent to the live pages.
+- **Card login**: the default profiles of Prime 2, XX and Phoenix log in only
+  with **F9** (player 1) or **F10** (player 2), or with Insert on the web page;
+  the card is no longer left on the reader by itself (``auto_taps=1`` in
+  ``ampass.ini`` brings that back, :doc:`online/ampass_ini`). Profile names are
+  written in capitals and are unique on a machine, and a new XX profile starts
+  with the BEGINNER title.
 - **Importer**: a **Phoenix 2** entry in the importer list that records, for
   research, how the original Phoenix 2 start-up talks to its SenseLock dongle.
   It needs the real dongle, asks for your agreement first and only uploads the

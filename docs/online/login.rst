@@ -26,9 +26,9 @@ select the player. Selecting first clears the assignment.
 
 .. note::
 
-   On a machine that was updated from an older version, the card emulation
-   file already exists and still says "do not leave the card on the reader".
-   If nobody is logged in after a credit, change ``repeat_ms`` as described in
+   The default profiles log in only when you press F9 (player 1) or F10
+   (player 2), or use Insert on the web page. The card is not left on the reader
+   by itself. To change that, set ``auto_taps=1`` as described in
    :ref:`online_ampass_ini_section`.
 
 Prime and Prime JE

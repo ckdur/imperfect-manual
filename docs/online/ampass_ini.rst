@@ -39,6 +39,7 @@ they are.
    [AMPASS]
    enabled=1
    readers=2
+   auto_taps=0
    insert_on_start=1
    repeat_ms=3000
    bind_readers=1
@@ -63,6 +64,12 @@ below, and looks like the example above after the game has started once.
    * - ``readers``
      - ``2``
      - How many readers to emulate (0-2).
+   * - ``auto_taps``
+     - ``0``
+     - ``1`` turns on the automatic card touches below (``insert_on_start`` and
+       ``repeat_ms``). With ``0`` (the default, also when the key is missing)
+       the default profiles log in only when you press F9 (player 1) or F10
+       (player 2), or use Insert on the web page.
    * - ``repeat_ms``
      - ``3000``
      - Touch the emulated card again every so many milliseconds, as if it
@@ -86,7 +93,7 @@ below, and looks like the example above after the game has started once.
 
 .. note::
 
-   **Machines updated from an older version** already have these files, with
-   ``repeat_ms=0``. There, nobody is logged in after a credit unless a real
-   card is used. Set ``repeat_ms=3000`` in the file of each game to get the
-   behaviour of a new machine.
+   Since version 2.0.0 nobody is logged in by themselves after a credit, on new
+   and on updated machines alike: use F9 / F10 or Insert, or a real card. To get
+   the old behaviour (the card left on the reader) set ``auto_taps=1`` and
+   ``repeat_ms=3000`` in the file of each game.
