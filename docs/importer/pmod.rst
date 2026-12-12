@@ -178,12 +178,13 @@ PMOD7 standalone images
 ^^^^^^^^^^^^^^^^^^^^^^^
 
 Besides the full Imperfect Collection, PMOD is also released as a standalone
-image, named ``pmod7_arcade_vX.Y.Z_RELEASE.img.gz``. It comes in three
-flavors, depending on the filesystem used for the game partition:
+image. It comes in two flavors, depending on the filesystem used for the game
+partition:
 
-- ``pmod7_arcade_...`` - **vfat**
-- ``pmod7_arcade_ext_...`` - **ext2**
-- ``pmod7_arcade_ntfs_...`` - **NTFS** (mounted with ntfs-3g)
+- ``pmod7_arcade_ext_vX.Y.Z_RELEASE.img.gz`` - **ext4** (without journal; the
+  name keeps ``ext`` for the ext family. It was ext2 up to 2026-12-12. The
+  FAT32 flavor is no longer built)
+- ``pmod7_arcade_ntfs_vX.Y.Z_RELEASE.img.gz`` - **NTFS** (mounted with ntfs-3g)
 
 They are etched and booted exactly like the Imperfect Collection (see
 :doc:`../start/etching` and :doc:`../start/boot`). The importer can copy the
