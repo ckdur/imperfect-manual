@@ -88,7 +88,7 @@ games; a number outside the game's range also becomes 0 there.
    * -
      -
      - ``title``
-     - 0-199: the title above your name (109 = none)
+     - 0-199: the title above your name (0 = BEGINNER, the default; 109 = none)
    * - ``[prime2]``
      - Prime 2
      - ``avatar``
