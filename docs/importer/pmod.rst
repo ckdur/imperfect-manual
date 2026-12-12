@@ -174,16 +174,16 @@ Troubleshooting
 - **PMOD not appearing in importer menu:**
 - Ensure your Imperfect Collection version supports PMOD integration.
 
-PMOD6 standalone images
+PMOD7 standalone images
 ^^^^^^^^^^^^^^^^^^^^^^^
 
 Besides the full Imperfect Collection, PMOD is also released as a standalone
-image, named ``pmod6_arcade_vX.Y.Z_RELEASE.img.gz``. It comes in three
+image, named ``pmod7_arcade_vX.Y.Z_RELEASE.img.gz``. It comes in three
 flavors, depending on the filesystem used for the game partition:
 
-- ``pmod6_arcade_...`` - **vfat**
-- ``pmod6_arcade_ext_...`` - **ext2**
-- ``pmod6_arcade_ntfs_...`` - **NTFS** (mounted with ntfs-3g)
+- ``pmod7_arcade_...`` - **vfat**
+- ``pmod7_arcade_ext_...`` - **ext2**
+- ``pmod7_arcade_ntfs_...`` - **NTFS** (mounted with ntfs-3g)
 
 They are etched and booted exactly like the Imperfect Collection (see
 :doc:`../start/etching` and :doc:`../start/boot`). The importer can copy the

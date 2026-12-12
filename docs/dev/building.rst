@@ -35,7 +35,7 @@ i386 kernels are rebuilt from scratch twice, plus pmod and four disk images.
    * - ``build.multiloader.release/``
      - ``imperfect_collection_v<VER>_RELEASE.img.gz`` + ``.qcow2``
    * - ``build.pmod.release/``
-     - ``pmod6_arcade_v<VER>_RELEASE.img.gz`` / ``.qcow2`` (vfat), ``..._ext_...`` (ext2) and ``..._ntfs_...`` (NTFS, mounted by ntfs-3g over FUSE)
+     - ``pmod7_arcade_v<VER>_RELEASE.img.gz`` / ``.qcow2`` (vfat), ``..._ext_...`` (ext2) and ``..._ntfs_...`` (NTFS, mounted by ntfs-3g over FUSE)
 
 Each ``.qcow2`` is made with ``qemu-img convert`` from the raw intermediate image,
 so it is about the size of the ``.gz``. To boot a build in a virtual machine:
