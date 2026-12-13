@@ -65,6 +65,17 @@ never left behind. Importing a game that is installed already replaces
 it, but only once the new copy is complete: until then the installed one
 stays as it is, so the free space must hold the whole new copy.
 
+System updates
+^^^^^^^^^^^^^^
+
+The system update carries its own PRO 2 and Jump packages (the executable
+and the start script, not the game data). It replaces an imported package
+only when the import used the same executable as the update's package. An
+import of another accepted build (for example the plain R14 executable of
+PRO 2) keeps its own package, executable and start script through the
+update, and so does an import made by an importer older than this rule.
+Import the game again to move it to another build.
+
 Saves and settings
 ^^^^^^^^^^^^^^^^^^
 

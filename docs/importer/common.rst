@@ -78,6 +78,14 @@ Notes
 
 - If a game fails to install, retry the process from the beginning.
 
+- Nothing on the game partition is deleted until the import is sure to go
+  ahead. When a game is not installed but an earlier, unfinished import left
+  some of its files behind, those files are removed only after the license
+  (it must include the game) and the game's executable (or, for the CD games,
+  the disc image) were accepted. A refused import leaves the game partition
+  as it was. The free space check counts the space those leftover files take,
+  since they are removed before the copy.
+
 The specifics for each type of game are written in the following sections.
 If there are some troubles in your installation process, please refer to the 
 specifics of each game type.
