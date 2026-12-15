@@ -40,6 +40,7 @@ they are.
    enabled=1
    readers=2
    auto_taps=0
+   stick_tap=1
    insert_on_start=1
    repeat_ms=3000
    bind_readers=1
@@ -70,6 +71,19 @@ below, and looks like the example above after the game has started once.
        ``repeat_ms``). With ``0`` (the default, also when the key is missing)
        the default profiles log in only when you press F9 (player 1) or F10
        (player 2), or use Insert on the web page.
+   * - ``stick_tap``
+     - ``1``
+     - Touch the card of a side **once** when the game waits for a card on its
+       reader (the title screen) and that side has a USB stick in its port, so
+       the stick's profile logs in. It does not depend on ``auto_taps``. A
+       side that is logged in is not touched again. ``0`` turns it off.
+   * - ``stick_delay_ms``
+     - ``1000``
+     - Wait at least this long after the game starts waiting for a card
+       before the stick tap.
+   * - ``stick_settle_ms``
+     - ``2000``
+     - Wait at least this long after the stick appeared in the port.
    * - ``repeat_ms``
      - ``3000``
      - Touch the emulated card again every so many milliseconds, as if it

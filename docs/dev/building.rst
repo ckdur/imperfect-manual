@@ -31,14 +31,20 @@ i386 kernels are rebuilt from scratch twice, plus pmod and four disk images.
    * - Directory
      - Key output
    * - ``build.multiloader.debug/``
-     - ``imperfect_collection_v<VER>.img.gz`` + ``.qcow2``, ``imperfect_collection_deploy.zip``
+     - ``imperfect_collection_v<VER>.img.gz`` (no ``.qcow2``), ``imperfect_collection_deploy.zip``
    * - ``build.multiloader.release/``
-     - ``imperfect_collection_v<VER>_RELEASE.img.gz`` + ``.qcow2``
+     - ``imperfect_collection_v<VER>_RELEASE.img.gz`` (no ``.qcow2``)
    * - ``build.pmod.release/``
      - ``pmod7_arcade_ext_v<VER>_RELEASE.img.gz`` / ``.qcow2`` (ext4; the name keeps ``ext`` for the ext family) and ``..._ntfs_...`` (NTFS, mounted by ntfs-3g over FUSE)
 
-Each ``.qcow2`` is made with ``qemu-img convert`` from the raw intermediate image,
-so it is about the size of the ``.gz``. To boot a build in a virtual machine:
+The multiloader build makes **no** ``.qcow2``. Only the PMod images still get one,
+made with ``qemu-img convert`` from the raw intermediate image (about the size of
+the ``.gz``). The scripts that boot the multiloader in a virtual machine need one
+as the base of their overlays, so ``tools/vmtest/ensure_qcow2.sh release|debug``
+makes it on demand from the ``.img.gz`` (into ``$VMTEST_IMG_CACHE``, by default
+``/media/Extended/vmtest-cache``; the first run takes a few minutes, and the
+result is reused while it is newer than the ``.img.gz``). To boot a build in a
+virtual machine:
 
 .. code-block:: bash
 

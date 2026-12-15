@@ -14,11 +14,18 @@ These games log a player in when a card touches the reader of that side.
   stick's profile is used instead.
 
 **Without readers**
-  The machine behaves as if a card were resting on each reader: insert a
-  credit and both sides are logged in by themselves a few seconds later, each
-  with the machine's default profile for that side, or with the profile of
-  the stick in its port. Then press the centre step on the side you want to
-  play on.
+  The machine stands in for the readers. Nobody is logged in by itself: press
+  **F9** (player 1) or **F10** (player 2) on the cabinet's keyboard, or use
+  *Insert* on the web page, to log in the machine's default profile of that
+  side. Then press the centre step on the side you want to play on.
+
+**With a USB stick**
+  When the game waits for a card on the title screen and a side has a stick in
+  its port, the machine touches that side's card **once** by itself, so the
+  stick's profile logs in as with a card. A side with no stick is not touched.
+  Pressing the centre step first plays as a guest, as on a machine with no
+  card. It is on by default (``stick_tap`` in
+  :ref:`online_ampass_ini_section`).
 
 The card readers are assigned to the players automatically. If you ever need
 to do it by hand (*SETUP MENU*, *CARD READER*): touch a card first, **then**

@@ -16,7 +16,8 @@ This chapter is split so that you can go straight to what you need:
   :ref:`USB sticks <online_usb_section>`, :ref:`logging in <online_login_section>`
   and :ref:`Online Matching <online_matching_section>`.
 - **From your phone**: :ref:`the Profile manager <online_web_section>`,
-  a web page of the cabinet to see and edit your profile, and its song
+  a web page of the cabinet to see and edit your profile, its
+  :ref:`shops and titles <online_shops_section>`, and its song
   player's :ref:`3D autoplay <online_3d_section>`.
 - **For streamers**: :ref:`the live pages <online_streaming_section>` (song,
   online match scores, pads) as a browser source.
@@ -37,6 +38,7 @@ This chapter is split so that you can go straight to what you need:
    login
    matching
    profile_manager
+   shops
    autoplay_3d
    streaming
    settings_page

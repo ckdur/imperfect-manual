@@ -106,6 +106,10 @@ What each game offers
     as the game words it, your plays and best grade. XX also tells cleared
     from failed; Prime and Prime 2 do not report that to the machine, so
     there only plays and grades are shown.
+  - **Shops** (:ref:`online_shops_section`): a **Chart shop** in Prime 2
+    (locked charts), and an **Avatar shop** and a **Title shop** in XX and
+    Phoenix, all paid with the PP of the profile. The avatar picker lists
+    only avatars you own.
   - **Titles** (XX, Phoenix) are shown by name, with what earns them. A title
     is **earned**: the machine's game server checks every song you play
     against the title's rule and keeps the titles you earned in your profile.
@@ -113,7 +117,9 @@ What each game offers
     in XX). Titles whose rule the machine cannot check (tournaments, staff,
     rankings, ...) cannot be earned here; the rules come with the updates,
     and requirements marked *unconfirmed* come from fan sources about the
-    original game. A new Phoenix profile starts as BEGINNER.
+    original game. A new Phoenix profile starts as BEGINNER. Titles no play
+    can earn are sold in the Title shop. A failed stage does not count for
+    any title (:ref:`online_titles_section`).
 
 **Infinity**
   Infinity keeps its profile on your stick, in the folder

@@ -29,6 +29,30 @@ machine only; none of it is in a released image yet. Dates are December 2026.
   research, how the original Phoenix 2 start-up talks to its SenseLock dongle.
   It needs the real dongle, asks for your agreement first and only uploads the
   recording it makes. It is not a backup of the game.
+- **Shops and titles** (Prime 2, XX, Phoenix, :ref:`online_shops_section`):
+  a **chart shop** for the 112 charts Prime 2 keeps locked (XX has none: its
+  version opens every chart), an **avatar shop** for XX and Phoenix, and a
+  **title shop** that sells the titles no play can earn (XX 200,000 PP,
+  Phoenix 10,000 PP). All use the PP of the profile; buying is refused while
+  the profile is playing. The riddle titles were removed: every title can be
+  earned or bought. Failed stages do not count for titles. Phoenix sends up to
+  eight *new title* splashes per stage and the game draws them on the last
+  result screen of the credit; XX draws them at the end of the credit. The
+  Phoenix titles 193 to 199 follow the conditions of the title page.
+- **Avatars**: every new profile starts with the game's own default avatar
+  (no random ones); the profile page lists only avatars you own, and XX pictures
+  are now the right ones (they were one number off).
+- **Stick login**: a USB stick in a side's port logs in once, by itself, when
+  the game waits for a card on the title screen (``stick_tap`` in
+  ``ampass.ini``, on by default; :ref:`online_ampass_ini_section`).
+- **Importer**: **PRO 2** and **Pump It Up Jump** are imported from a plain
+  game folder (only known executables are accepted, the movies are optional,
+  :doc:`importer/other`), and the **original Exceed** has its own entry and
+  license feature, ``exceed_orig`` (:doc:`importer/exceed_orig`). In the menu,
+  PRO 2 and Pump Jump now come before Infinity. An import that is refused
+  deletes nothing of the installed game.
+- **Building**: the multiloader build no longer makes a ``.qcow2``; the test
+  scripts make one on demand (:doc:`dev/building`). PMod builds still do.
 - **License pages** (the download and the audit pages of the license site)
   use the same look as the cabinet's web.
 

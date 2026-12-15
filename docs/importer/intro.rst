@@ -16,6 +16,7 @@ from the settings menu.
    microdog_3_4
    microdog_4_0_single
    microdog_4_0_fiestafs
+   exceed_orig
    infinity
    hasp
    senselock

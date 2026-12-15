@@ -1,3 +1,10 @@
 Exceed / Exceed Mini
 ~~~~~~~~~~~~~~~~~~~~
 
+
+Two games are covered here:
+
+- **Pump It Up Exceed**, the original international release (builds of
+  March 25 and April 8, 2004). It needs the ``exceed_orig`` license feature
+  and no dongle (:doc:`../importer/exceed_orig`).
+- **Pump It Up Exceed Mini**, a separate game (:doc:`../importer/microdog_3_4`).
