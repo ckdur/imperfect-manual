@@ -22,6 +22,9 @@ yours from then on. Changes are picked up the next time a game starts.
    p1=
    p2=
 
+   [display]
+   fps_cap=0
+
    [web]
    enabled=1
    port=80
@@ -172,6 +175,26 @@ Settings of the :ref:`Profile manager <online_web_section>`.
 
 The page shows nothing without a valid license, and the page of a game only
 when that game is installed.
+
+.. _online_display_ini_section:
+
+The ``[display]`` section
+-------------------------
+
+.. list-table::
+   :header-rows: 1
+   :widths: 18 14 68
+
+   * - Key
+     - Default
+     - Meaning
+   * - ``fps_cap``
+     - ``0``
+     - ``1``: every game is capped at 60 frames per second ("Force 60 fps"
+       on the settings page). ``0`` (the default, also when the key is
+       missing): no cap, the games follow only the display's vsync; turn the
+       cap on if some games run too fast on your screen. Read each time a
+       game starts.
 
 .. _online_stream_ini_section:
 

@@ -22,7 +22,8 @@ sticks without a key, but changing a port needs it.
 
 Settings are in two groups:
 
-* **Normal**: the match service address, the LAN server, the QR code, the
+* **Normal**: "Force 60 fps" (caps every game at 60 frames per second; turn it
+  off only if the screen has working vsync), the match service address, the LAN server, the QR code, the
   names in the side bars, the live pages (live scores, now playing, the pads),
   the song cache and the PMod limits.
 * **Dangerous**: the certificate check of the match service, USB sticks and

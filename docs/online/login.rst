@@ -24,8 +24,8 @@ These games log a player in when a card touches the reader of that side.
   its port, the machine touches that side's card **once** by itself, so the
   stick's profile logs in as with a card. A side with no stick is not touched.
   Pressing the centre step first plays as a guest, as on a machine with no
-  card. It is on by default (``stick_tap`` in
-  :ref:`online_ampass_ini_section`).
+  card. It is off by default: set ``stick_login=1`` in
+  :ref:`online_ampass_ini_section` to turn it on.
 
 The card readers are assigned to the players automatically. If you ever need
 to do it by hand (*SETUP MENU*, *CARD READER*): touch a card first, **then**
