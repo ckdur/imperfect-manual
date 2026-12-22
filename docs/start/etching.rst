@@ -15,9 +15,11 @@ Downloading
 -----------
 
 The download page is `NTDEC/Imperfect <https://ckdur.dev/ntdec/imperfect>`_. The
-same files are in these MEGA folders:
+same files are here (MEGA folders, and Google Drive for the full image):
 
 - **Image folder (2.0.0)** `Download here <https://mega.nz/folder/VN4UgISL#PwP6X45MrTf_cGeQedeBtg>`_
+- **Full image, all games installed (2.0.0)** `Download here <https://drive.google.com/file/d/13P-Z6oCub5PRzOvoylBgUY-r71kcggFq/view?usp=sharing>`_
+  (about 534 GiB compressed; it needs a disk of at least 600 GB)
 - **Image folder (1.3.1 and older)** `Download here <https://mega.nz/folder/BUIgxJgI#Mti4JBk3kv4G-uXk1v5YLw>`_
 - **Updates** `Download here <https://mega.nz/folder/wNJyDChY#-a9nsLkCC9-zY7uSO8apfA>`_
 
