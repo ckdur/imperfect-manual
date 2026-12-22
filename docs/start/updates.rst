@@ -77,7 +77,7 @@ Updates reference
 ^^^^^^^^^^^^^^^^^
 
 All the updates can be downloaded from the following link:
-**Updates** `Download here <https://mega.nz/folder/ZUBVhAhZ#-a9nsLkCC9-zY7uSO8apfA>`_
+**Updates** `Download here <https://mega.nz/folder/wNJyDChY#-a9nsLkCC9-zY7uSO8apfA>`_
 
 The updates are organized in the following way:
 

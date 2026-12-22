@@ -14,12 +14,12 @@ needs to be decompressed and written as a raw disk image.
 Downloading
 -----------
 
-Originally the downloading is in the public website of 
-`NTDEC/Imperfect  <https://ntdec.net/imperfect>`_ but probably the demo graphics
-are a little annoying. We provide the images in the following mega links:
+The download page is `NTDEC/Imperfect <https://ckdur.dev/ntdec/imperfect>`_. The
+same files are in these MEGA folders:
 
-- **Image folder** `Download here <https://mega.nz/folder/5UZDCbgL#Mti4JBk3kv4G-uXk1v5YLw>`_
-- **Updates** `Download here <https://mega.nz/folder/ZUBVhAhZ#-a9nsLkCC9-zY7uSO8apfA>`_
+- **Image folder (2.0.0)** `Download here <https://mega.nz/folder/VN4UgISL#PwP6X45MrTf_cGeQedeBtg>`_
+- **Image folder (1.3.1 and older)** `Download here <https://mega.nz/folder/BUIgxJgI#Mti4JBk3kv4G-uXk1v5YLw>`_
+- **Updates** `Download here <https://mega.nz/folder/wNJyDChY#-a9nsLkCC9-zY7uSO8apfA>`_
 
 Download the version of preference from the *Image Folder*. We recommend
 downloading the latest version provided. If an inferior version was downloaded,

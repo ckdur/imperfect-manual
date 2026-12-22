@@ -62,7 +62,7 @@ To license your Imperfect Collection installation, follow these steps.
    - Send the generated `request.txt` file to NTDEC if you are supporting.
      (site: `ckdur Patreon <https://patreon.com/ckdur>`_)
 
-   - For free users, please go directly to `http://ntdec.net:8080/ <http://ntdec.net:8080/>`_ .
+   - For free users, please go directly to `https://ckdur.dev/ntdec/imperfect-license/ <https://ckdur.dev/ntdec/imperfect-license/>`_ .
      Put the serial (From the screen or the `request.txt`) and a name of maximum
      20 characters. If you put more than 20 characters, will be truncated.
   
