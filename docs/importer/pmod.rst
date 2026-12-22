@@ -19,27 +19,38 @@ PMOD Functionality
 
 .. note::
     The songs of **1st, 2nd, 3rd (OBG), OBG SE, Perfect Collection, Premiere,
-    Rebirth, Extra, Exceed** and the games up to **NX** are read by PMOD from
-    the game's own data folders (see *Old games in the PMOD wheel* below).
-    This was added after the 2.0.0 images were made: a 2.0.0 disk may not have
-    it (not checked against every release image).
+    Rebirth, Extra, Exceed** and the games up to **NX**, and those of **PRO 2**,
+    **Pump It Up Jump** and **Infinity**, are read by PMOD from the game's own
+    data folders (see *Old games in the PMOD wheel* below).
 
 Old games in the PMOD wheel
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-PMOD lists the songs of 1st up to NX straight from the imported game: one
-wheel entry **per game and song**, so a song that exists in three games is
-three entries with their own charts (the game's name is the subtitle).
-"Come Back", for example, has two different song numbers (46 and 212) in
-Premiere 2, Premiere 3 and Prex 2, and both are listed.
+PMOD lists the songs of 1st up to NX straight from the imported game. A song
+is listed **once**, from the newest game that has it: song numbers stay the
+same across the games, so A01 of Phoenix hides the A01 of Exceed, Exceed 2,
+Zero and NX, and a song is also not repeated when another game lists it under
+the same title. 1st, 2nd, 3rd (OBG), OBG SE and Extra number their songs by
+track, which says nothing across games, so their songs are always listed (the
+game's name is the subtitle).
 
-- **Channel and version**: the old games have no channels. PMOD files each song
-  under *K-POP*, *ORIGINAL*, *WORLD MUSIC*, *J-MUSIC* or *XROSS* from the lists
-  of the later games (Fiesta to Phoenix) when it is in them, else from a table
-  built from those lists, else by a rule of thumb (licensed pop mixes are
-  K-POP, the licensed western and Latin songs of Premiere and Prex 3 are WORLD
-  MUSIC, Andamiro's own songs ORIGINAL). The rule of thumb can be wrong for a
-  few songs. The version shown is the game the song was released in.
+- **Version and series**: the version shown is the game the song was released
+  in, taken from its number: Axx Exceed, Bxx Exceed 2, Cxx Zero, Dxx NX, Exx
+  NX 2, Fxx NX Absolute, 1xx to 5xx the first games; other numbers from the
+  lists of the later games. The song is in the series of that game (a 1st song
+  read from NX is in *1ST~PERFECT*).
+- **Channel**: the old games have no channels. When a later game (Fiesta to
+  Phoenix) lists the song, PMOD uses Andamiro's channel. Otherwise the artist
+  decides: a Korean artist is *K-POP*, Andamiro and its in-house composers
+  (BanYa, Yahpp and the like) are *ORIGINAL*, anyone else is *WORLD MUSIC*.
+  *J-MUSIC* exists from Prime on and *XROSS* (songs of other rhythm games)
+  from Prime 2 on, so the old games have neither. A few artists were
+  classified by hand and can be wrong.
+- **PRO 2, Pump It Up Jump and Infinity**: their songs are in the series
+  *PRO*, *PRO 2*, *JUMP* and *INFINITY* (PRO 2's packs join *PRO 2*), with the
+  channel of their artist. PRO 2's course stages and Infinity's music trains,
+  missions, easy mode and unfinished charts are not listed. They never hide a
+  song of the arcade games with the same title.
 - **Background animations**: the song's own animation is played from the game
   data (the sprite animations of 1st to NX, the 3D scenes of Extra, Prex 2 and
   Prex 3, and the folder animations of Fiesta to Prime 2). It repeats until the

@@ -1,17 +1,24 @@
 .. _changelog_after_200_section:
 
-Since 2.0.0 (development, not released)
-=======================================
+Added in December 2026 (2.0.0 release of 22 December 2026)
+===========================================================
 
-Work done after the 2.0.0 images, in the source tree and tested in a virtual
-machine only; none of it is in a released image yet. Dates are December 2026.
+Work done after the first 2.0.0 images. The 2.0.0 release image and the update
+package (``update.acd40f50.upd``) published on 22 December 2026 contain all of
+it.
 
-- **PMOD**: old games (1st up to NX) listed with their own **channel and
-  version**, one wheel entry per game and song (no more merging of songs that
-  share a title), and their **background animations** played from the game
-  data, repeating until the song ends (:doc:`importer/pmod`). PMOD was merged
-  with the upstream project (OpenGL as the default renderer, AV1 movies, new
-  PDLC package format).
+- **PMOD 7.5** (it was shown as 7.2 or PMOD5 before): merged with the upstream
+  project (OpenGL as the default renderer, AV1 movies, new PDLC package format).
+  Old games (1st up to NX) are listed with their **background animations**
+  played from the game data, repeating until the song ends. A song is listed
+  **once**, from the newest game that has it (A01 of Phoenix hides the A01 of
+  Exceed, Exceed 2, Zero and NX). Every song has a **channel**: K-POP for Korean
+  artists, ORIGINAL for Andamiro and its in-house composers, WORLD MUSIC for the
+  rest (J-MUSIC from Prime on, XROSS from Prime 2 on), and its **version** and
+  series follow its number (Axx Exceed, Bxx Exceed 2, Cxx Zero, Dxx NX, Exx
+  NX 2, Fxx NX Absolute). The songs of **PRO 2**, **Pump It Up Jump** and
+  **Infinity** are in the series PRO, PRO 2, JUMP and INFINITY instead of one
+  channel per folder (:doc:`importer/pmod`).
 - **3D autoplay / live pages**: the 3D view follows a running game more
   closely (the game waits for the page while it calculates, then starts at the
   right moment), with judgement windows and scoring taken from each game's
@@ -43,8 +50,8 @@ machine only; none of it is in a released image yet. Dates are December 2026.
   (no random ones); the profile page lists only avatars you own, and XX pictures
   are now the right ones (they were one number off).
 - **Stick login**: a USB stick in a side's port logs in once, by itself, when
-  the game waits for a card on the title screen (``stick_tap`` in
-  ``ampass.ini``, on by default; :ref:`online_ampass_ini_section`).
+  the game waits for a card on the title screen (``stick_login=1`` in
+  ``ampass.ini``, off by default; :ref:`online_ampass_ini_section`).
 - **Importer**: **PRO 2** and **Pump It Up Jump** are imported from a plain
   game folder (only known executables are accepted, the movies are optional,
   :doc:`importer/other`), and the **original Exceed** has its own entry and

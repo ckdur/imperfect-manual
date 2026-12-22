@@ -142,9 +142,9 @@ The updates are organized in the following way:
     PMOD itself moved to **PMOD6**.
   - Executables are now checked against a signature before they are loaded.
 
-- **1.3.1 - 2.0.0** - the user-facing list is in :ref:`changelog_section`.
-  *file name and date are published with the release in
-  the Updates folder.* A new base system; the changes are:
+- **1.3.1 - 2.0.0** - `update.acd40f50.upd` (Mon Dec 22 2026). The
+  user-facing list is in :ref:`changelog_section` and
+  :ref:`changelog_after_200_section`. A new base system; the changes are:
 
   - **New base OS ("NTDECOS")**: own kernel, initramfs and userland, built
     entirely from source (no original Andamiro payloads are needed to build the
@@ -166,7 +166,7 @@ The updates are organized in the following way:
     titles. See :ref:`the games section <games_compat_section>`.
   - Fixes for a heap corruption in the menu (`game.ini` handling) and in the
     sound thread.
-  - **PMOD6 images** in vfat, ext2 and NTFS flavors, and ffmpeg 8.0 for PMOD
+  - **PMOD 7.5 images** in ext4 and NTFS flavors, and ffmpeg 8.0 for PMOD
     (the games keep ffmpeg 4.4.4).
   - The loader image can be built as a qcow2 and run in a virtual machine. See
     :doc:`../dev/building`.
