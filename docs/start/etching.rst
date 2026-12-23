@@ -15,11 +15,12 @@ Downloading
 -----------
 
 The download page is `NTDEC/Imperfect <https://ckdur.dev/ntdec/imperfect>`_. The
-same files are here (MEGA folders, and Google Drive for the full image):
+same files are here (MEGA folders, and a torrent for the full image):
 
 - **Image folder (2.0.0)** `Download here <https://mega.nz/folder/VN4UgISL#PwP6X45MrTf_cGeQedeBtg>`_
-- **Full image, all games installed (2.0.0)** `Download here <https://drive.google.com/file/d/13P-Z6oCub5PRzOvoylBgUY-r71kcggFq/view?usp=sharing>`_
-  (about 534 GiB compressed; it needs a disk of at least 600 GB)
+- **Full image, all games installed (2.0.0)** `Torrent <https://ckdur.dev/ntdec/imperfect/imperfect_collection_v2_0_0.torrent>`_
+  (about 534 GiB compressed, in 11 parts; it needs a disk of at least 600 GB).
+  See :ref:`full_image_torrent` below.
 - **Image folder (1.3.1 and older)** `Download here <https://mega.nz/folder/BUIgxJgI#Mti4JBk3kv4G-uXk1v5YLw>`_
 - **Updates** `Download here <https://mega.nz/folder/wNJyDChY#-a9nsLkCC9-zY7uSO8apfA>`_
 
@@ -27,6 +28,48 @@ Download the version of preference from the *Image Folder*. We recommend
 downloading the latest version provided. If an inferior version was downloaded,
 you can upgrade the system by downloading the updates. Go to the section :ref:`updates_section`
 for further information.
+
+.. _full_image_torrent:
+
+Full image (torrent)
+--------------------
+
+Open the `.torrent` file with any BitTorrent client (qBittorrent, Transmission,
+Deluge...). It downloads the folder `imperfect_collection.v2_0_0` with 11 parts,
+`imperfect_collection.v2_0_0.img.gz.00` to `.10` (50 GiB each, the last one
+smaller), and `imperfect_collection.v2_0_0.img.gz.sha256`. Leave the client
+seeding afterwards if you can: there is only one seed at the start.
+
+The parts are pieces of a single `.img.gz` file, cut in order. Join them, then
+etch the result as explained below for your system.
+
+**Linux and macOS** can join and etch in one go, with no extra disk space (use
+`/dev/rdiskX` and `bs=4m` on macOS):
+
+.. code-block:: bash
+
+   cd imperfect_collection.v2_0_0
+   cat imperfect_collection.v2_0_0.img.gz.?? | gunzip -c | sudo dd of=/dev/sdX bs=4M status=progress
+
+`.??` takes the 11 parts in order and leaves out the `.sha256` file. To keep a
+joined copy (about 534 GiB more) and check it first:
+
+.. code-block:: bash
+
+   cat imperfect_collection.v2_0_0.img.gz.?? > imperfect_collection.v2_0_0.img.gz
+   sha256sum -c imperfect_collection.v2_0_0.img.gz.sha256
+
+**Windows**: join the parts into one file (about 534 GiB more free space are
+needed) by opening a command prompt (`cmd`) in the folder and running, as one line:
+
+.. code-block:: bat
+
+   copy /b imperfect_collection.v2_0_0.img.gz.00+imperfect_collection.v2_0_0.img.gz.01+imperfect_collection.v2_0_0.img.gz.02+imperfect_collection.v2_0_0.img.gz.03+imperfect_collection.v2_0_0.img.gz.04+imperfect_collection.v2_0_0.img.gz.05+imperfect_collection.v2_0_0.img.gz.06+imperfect_collection.v2_0_0.img.gz.07+imperfect_collection.v2_0_0.img.gz.08+imperfect_collection.v2_0_0.img.gz.09+imperfect_collection.v2_0_0.img.gz.10 imperfect_collection.v2_0_0.img.gz
+
+Then etch `imperfect_collection.v2_0_0.img.gz` with balenaEtcher (below). To
+check the joined file, compare the output of
+`certutil -hashfile imperfect_collection.v2_0_0.img.gz SHA256` with the hash in
+the `.sha256` file.
 
 Linux
 -----
